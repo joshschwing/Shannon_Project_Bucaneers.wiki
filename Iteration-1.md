@@ -18,7 +18,7 @@ overlooked abnormalities that could suggest underlying diseases under patients.
 ## 4. UML Use Case Diagram:
 ## 5. UI Sketches:
 ## 6. Key use-cases:
-## 7.Architechture
+## 7. Architecture:
 * Packages: 
 * Frameworks: 
 * Components: 
