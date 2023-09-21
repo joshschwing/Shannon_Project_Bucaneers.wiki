@@ -2,7 +2,7 @@
 
 ***
 
-## 1:Team Info:
+## 1. Team Info:
 * Team Name: Bucaneers
 * Team Members: Devoux Deysel, Josh Schwing, Tony Garcia, and Jacob Olmos
 ## 2. Vision Statement:
