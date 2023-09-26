@@ -45,6 +45,7 @@ overlooked abnormalities that could suggest underlying diseases under patients.
 - Python or C++ (backend)
 - SQL (backend)
 ### Frameworks: 
+- Apple HealthKit
 ### Components: 
 - Apple Watch
 - iPhone
