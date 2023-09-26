@@ -26,12 +26,12 @@ overlooked abnormalities that could suggest underlying diseases under patients.
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/14316950-ebab-47be-ba83-9f51c5c2c9f3" height = "400">
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/6e547236-f6f0-4d20-88b1-29af6a175388" height = "400">
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/ce9be270-9873-4aa6-9e30-a51921f0dff2" width = "300">
-![Mobile-Hamburger-Menu](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e418e022-c1be-450d-9de8-1ae249358b3b)
-![Mobile-Account-Tab](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/3c0ddba1-226e-49e8-9dc7-d46880ce294c)
-![Mobile-Notification-Tab](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f624f70e-9ad2-411b-920e-5dca4a45fc53)
-![Mobile-Search-Page](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/9924556a-b2ee-48df-a7d6-67e9645d58e1)
-![Mobile-Search-Results](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/7447d5ff-45bf-4716-adf3-9602235792bd)
-![Mobile-Patient-Profile](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/5c8c934f-3d51-4554-bd11-7bcb94baf2e1)
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e418e022-c1be-450d-9de8-1ae249358b3b" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/3c0ddba1-226e-49e8-9dc7-d46880ce294c" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f624f70e-9ad2-411b-920e-5dca4a45fc53" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/9924556a-b2ee-48df-a7d6-67e9645d58e1" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/7447d5ff-45bf-4716-adf3-9602235792bd" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/5c8c934f-3d51-4554-bd11-7bcb94baf2e1" width = "300">
 
 ## 6. Key use-cases:
 * View notifications: including patient messages, critical alerts, and non critical alerts (notifications). Critical alerts would be those requiring immediate attention, such as phone call and possible ambulance via geolocation. The messages on this platform are not meant to serve as an instant messaging client, but rather as a way for patients to submit questions to healthcare professionals, or to request assistance.
