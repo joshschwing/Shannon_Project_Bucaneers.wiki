@@ -18,6 +18,15 @@ overlooked abnormalities that could suggest underlying diseases under patients.
 * Homepage/Dashboard showing quick links and critical alerts
 ## 4. UML Use Case Diagram:
 ## 5. UI Sketches:
+![Desktop-UI](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f3bd764b-2a84-462d-86c3-918400251213)
+![Desktop-UI-Hamburger-Menu](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/539b8bee-a9fa-4097-aa55-9afd19c1c8c8)
+![Desktop-UI-Account-Tab](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/7f30be02-8221-4c3b-afa3-ed5edcd3faf8)
+![Desktop-UI-Notification-Tab](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/0c1cf75b-2458-41e6-b45e-471a8101d427)
+![Desktop-UI-Search-Page](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/c1d27d98-31ee-4554-a084-4770a5912001)
+![Desktop-UI-Search-Results](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/14316950-ebab-47be-ba83-9f51c5c2c9f3)
+![Desktop-UI-Patient-Profile](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/6e547236-f6f0-4d20-88b1-29af6a175388)
+
+
 ## 6. Key use-cases:
 * View notifications: including patient messages, critical alerts, and non critical alerts (notifications). Critical alerts would be those requiring immediate attention, such as phone call and possible ambulance via geolocation. The messages on this platform are not meant to serve as an instant messaging client, but rather as a way for patients to submit questions to healthcare professionals, or to request assistance.
 * Patient Search, with search by name, DOB, Patient ID number, and phone number. This will display a list of all matches for the search criteria, as well as a general status of the patient determined via their health data collection (Critical, At Risk, Good, Great). The name on the search result page will also serve as a link to the patient's profile.
