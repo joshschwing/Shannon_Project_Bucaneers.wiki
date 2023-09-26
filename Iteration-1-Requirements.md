@@ -25,7 +25,8 @@ overlooked abnormalities that could suggest underlying diseases under patients.
 ![Desktop-UI-Search-Page](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/c1d27d98-31ee-4554-a084-4770a5912001)
 ![Desktop-UI-Search-Results](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/14316950-ebab-47be-ba83-9f51c5c2c9f3)
 ![Desktop-UI-Patient-Profile](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/6e547236-f6f0-4d20-88b1-29af6a175388)
-![Mobile-Dashboard](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/ce9be270-9873-4aa6-9e30-a51921f0dff2) ![Mobile-Hamburger-Menu](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e418e022-c1be-450d-9de8-1ae249358b3b)
+<"https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/ce9be270-9873-4aa6-9e30-a51921f0dff2" width = "100">
+![Mobile-Hamburger-Menu](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e418e022-c1be-450d-9de8-1ae249358b3b)
 ![Mobile-Account-Tab](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/3c0ddba1-226e-49e8-9dc7-d46880ce294c)
 ![Mobile-Notification-Tab](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f624f70e-9ad2-411b-920e-5dca4a45fc53)
 ![Mobile-Search-Page](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/9924556a-b2ee-48df-a7d6-67e9645d58e1)
