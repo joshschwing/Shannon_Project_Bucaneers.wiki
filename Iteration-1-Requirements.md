@@ -39,13 +39,13 @@ overlooked abnormalities that could suggest underlying diseases under patients.
 * User (nurse/doctor/employee) account view: this can be locked from editing by admin only, or allow for user to make minor changes to their account
 * Homepage/Dashboard showing quick links and critical alerts: quick links will show links to the same links as the hamburger menu, and the critical alerts pane will show a condensed version of the critical alert page
 ## 7. Architecture:
-Packages:
+* Packages:
 - HTML, CSS, JavaScript (frontend)
 - Objective C/Swift (frontend)
 - Python or C++ (backend)
 - SQL (backend)
-Frameworks: 
-Components: 
+* Frameworks: 
+* Components: 
 - Apple Watch
 - iPhone
 - Web browser (mobile or desktop)
