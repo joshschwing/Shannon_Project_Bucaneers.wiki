@@ -17,6 +17,7 @@ overlooked abnormalities that could suggest underlying diseases under patients.
 * User (nurse/doctor/employee) account view
 * Homepage/Dashboard showing quick links and critical alerts
 ## 4. UML Use Case Diagram:
+![image](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/69bd699e-477b-4bd0-b553-e0f502be2b2d)
 ## 5. UI Sketches:
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f3bd764b-2a84-462d-86c3-918400251213" height = "400">
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/539b8bee-a9fa-4097-aa55-9afd19c1c8c8" height = "400">
