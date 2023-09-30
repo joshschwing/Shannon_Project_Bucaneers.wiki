@@ -36,7 +36,9 @@ Improved list of key use cases from the previous iteration.
 Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
 
 ## 7. Architecture:
-Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
+* For the patient side of the software, we will use an Apple Watch app, and iPhone, and Apple's HealthKit. This will be used to pull health data from the watch, and sync it to the patient's account on our database.
+* For the healthcare provider side, we will have the software be web based, therefore accessible from any device with a web browser, PCs, tablets, and smartphones. This is the software that will be used to view patient data and do most of the functions in our program.
+* What both frontends will interact with will be our mySQL server backend. This will store all user data.
 
 * Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
 * Include a picture of how your stack will appear in deployment if it is not standard.
