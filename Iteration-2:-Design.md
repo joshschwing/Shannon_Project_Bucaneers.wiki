@@ -37,7 +37,7 @@ Key use-cases explained as sequence diagrams (a few of them) to identify key com
 
 ## 7. Architecture:
 * For the patient side of the software, we will use an iPhone app, and Apple's HealthKit. The iPhone will already store health data collected by the watch, so no watch app is necessary, as the iPhone can upload the stored health data on its own. This app will be written in Swift.
-* For the healthcare provider side, we will have the software be web based, therefore accessible from any device with a web browser, PCs, tablets, and smartphones. This is the software that will be used to view patient data and do most of the functions in our program.
+* For the healthcare provider side, we will have the software be web based, therefore accessible from any device with a web browser, PCs, tablets, and smartphones. This is the software that will be used to view patient data and do most of the functions in our program. This side will be in HTML, CSS, and JavaScript.
 * What both frontends will interact with will be our mySQL server backend. This will store all user data.
 
 ## 8. UML Class diagram(s):
