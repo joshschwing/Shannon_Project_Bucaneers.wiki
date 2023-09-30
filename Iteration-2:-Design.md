@@ -8,8 +8,9 @@
 The goal of this application is to make it easier for Shannon Health to be able to keep track of customers cardiac health and other health related information by using new technology in apple watches called ECG. Healthcare providers can identify inconsistent methods of measurements and overlooked abnormalities that could suggest underlying diseases under patients.
 
 ## Feature List:
-Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
-
+### Key Features:
+### Planned:
+### If time permits:
 ## UML Use Case Diagram:
 Improved use case model from the previous iterations.
 
