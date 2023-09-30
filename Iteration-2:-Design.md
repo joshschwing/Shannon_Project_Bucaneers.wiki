@@ -1,6 +1,7 @@
 # Project/Product Title
 
-## Team Info: Include team's name, team members' names.
+## Team Info:
+
 
 ## Vision Statement: Summarize your project in a few sentences.
 
