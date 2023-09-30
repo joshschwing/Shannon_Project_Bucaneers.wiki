@@ -36,7 +36,7 @@ Improved list of key use cases from the previous iteration.
 Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
 
 ## 7. Architecture:
-* For the patient side of the software, we will use an Apple Watch app, and iPhone, and Apple's HealthKit. This will be used to pull health data from the watch, and sync it to the patient's account on our database.
+* For the patient side of the software, we will use an iPhone app, and Apple's HealthKit. The iPhone will already store health data collected by the watch, so no watch app is necessary, as the iPhone can upload the stored health data on its own. This app will be written in Swift.
 * For the healthcare provider side, we will have the software be web based, therefore accessible from any device with a web browser, PCs, tablets, and smartphones. This is the software that will be used to view patient data and do most of the functions in our program.
 * What both frontends will interact with will be our mySQL server backend. This will store all user data.
 
