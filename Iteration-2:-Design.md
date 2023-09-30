@@ -7,15 +7,20 @@
 ## Vision Statement:
 The goal of this application is to make it easier for Shannon Health to be able to keep track of customers cardiac health and other health related information by using new technology in apple watches called ECG. Healthcare providers can identify inconsistent methods of measurements and overlooked abnormalities that could suggest underlying diseases under patients.
 
-## Feature List: Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
+## Feature List:
+Improved list the features from the previous iteration. Identify key features of your project, the features or use-cases you plan on targeting first for implementation, and the "if time permits" features as extended features.
 
-## UML Use Case Diagram: Improved use case model from the previous iterations.
+## UML Use Case Diagram:
+Improved use case model from the previous iterations.
 
-## Key use-cases: Improved list of key use cases from the previous iteration.
+## Key use-cases:
+Improved list of key use cases from the previous iteration.
 
-## Sequence Diagrams: Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
+## Sequence Diagrams:
+Key use-cases explained as sequence diagrams (a few of them) to identify key components of the system.
 
-## Architecture: Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
+## Architecture:
+Give your full technology stack as well as any other APIs/frameworks you plan on incorporating.
 
 * Include an architecture overview diagram (UML subsystem diagram) and its explanation, so we can see you have a basic understanding of the components and how they will interact.
 * Include a picture of how your stack will appear in deployment if it is not standard.
