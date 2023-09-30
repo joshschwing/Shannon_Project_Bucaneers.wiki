@@ -1,7 +1,8 @@
 # Project/Product Title
 
 ## Team Info:
-
+* Team Name: Bucaneers
+* Team Members: Devoux Deysel, Josh Schwing, Tony Garcia, and Jacob Olmos
 
 ## Vision Statement: Summarize your project in a few sentences.
 
