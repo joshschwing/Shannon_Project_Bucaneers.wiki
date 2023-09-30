@@ -17,7 +17,11 @@ The goal of this application is to make it easier for Shannon Health to be able 
 ### Planned:
 ### If time permits:
 ## UML Use Case Diagram:
-Improved use case model from the previous iterations.
+(old one as placeholder)
+
+
+![](https://user-images.githubusercontent.com/104157021/270828957-f3356cc2-ff2a-4fa9-a586-9dd2f446867a.jpg)
+
 
 ## Key use-cases:
 Improved list of key use cases from the previous iteration.
