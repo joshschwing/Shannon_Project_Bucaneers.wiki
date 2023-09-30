@@ -9,6 +9,11 @@ The goal of this application is to make it easier for Shannon Health to be able 
 
 ## Feature List:
 ### Key Features:
+* View notifications
+* Patient Search
+* Patient Profile View
+* User (nurse/doctor/employee) account view
+* Homepage/Dashboard showing quick links and critical alerts
 ### Planned:
 ### If time permits:
 ## UML Use Case Diagram:
