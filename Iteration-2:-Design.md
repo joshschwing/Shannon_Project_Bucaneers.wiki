@@ -55,4 +55,5 @@ Key use-cases explained as sequence diagrams (a few of them) to identify key com
 * Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
 
 ## 10. Project Timeline:
+https://docs.google.com/spreadsheets/d/1pTfUlz-M-5yAy4KIZiul3WzCFUBfKpo2IfmnTp-5J5M/edit#gid=0
 ![image](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/94d568c1-1dc6-40a8-ad25-7da26456b3e1)
