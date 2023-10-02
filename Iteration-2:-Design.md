@@ -55,6 +55,4 @@ Key use-cases explained as sequence diagrams (a few of them) to identify key com
 * Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
 
 ## 10. Project Timeline:
-* Make sure you have project backlog created in the Projects tab of your GitHub projects repo. Assign tasks to your team members.
-* Make a project timeline chart (using google sheets) to show your project's planning of activities, dependencies, and task assignments. Add a snapshot of it here. Make sure that all task deadlines finish by the end of the semester before project presentation.
-* Include the current snapshot of your project timeline here and also provide a link to your project time (Google Sheets?)
+![image](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/94d568c1-1dc6-40a8-ad25-7da26456b3e1)
