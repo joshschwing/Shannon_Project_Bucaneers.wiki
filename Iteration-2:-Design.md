@@ -24,8 +24,6 @@ The goal of this application is to make it easier for Shannon Health to be able 
 
 
 ## 5. Key use-cases:
-Improved list of key use cases from the previous iteration.
-(copy pasted list from it.1, needs more detail added)
 * View notifications: including patient messages, critical alerts, and non critical alerts (notifications). Critical alerts would be those requiring immediate attention, such as phone call and possible ambulance via geolocation. The messages on this platform are not meant to serve as an instant messaging client, but rather as a way for patients to submit questions to healthcare professionals, or to request assistance.
 * Patient Search, with search by name, DOB, Patient ID number, and phone number. This will display a list of all matches for the search criteria, as well as a general status of the patient determined via their health data collection (Critical, At Risk, Good, Great). The name on the search result page will also serve as a link to the patient's profile.
 * Patient Profile View: each patients page will show information about them (age, sex, etc), contact info (phone, email, address), their health status (Critical, At Risk, Good, Great), as well as most recent collected health data. There will also be an option to link out to the provider's EHS for the patient account on there.
