@@ -8,17 +8,16 @@
 The goal of this application is to make it easier for Shannon Health to be able to keep track of customers cardiac health and other health related information by using new technology in apple watches called ECG. Healthcare providers can identify inconsistent methods of measurements and overlooked abnormalities that could suggest underlying diseases under patients.
 
 ## 3. Feature List:
-### Key Features:
-* View notifications
-* Patient Search
-* Patient Profile View
+### Key Features (in progress):
 * User (nurse/doctor/employee) account view
 * Homepage/Dashboard showing quick links and critical alerts
 ### Planned:
+* View notifications
+* Patient Search
+* Patient Profile View
 ### If time permits:
+* Messages
 ## 4. UML Use Case Diagram:
-(old one as placeholder)
-
 
 ![](https://user-images.githubusercontent.com/104157021/270828957-f3356cc2-ff2a-4fa9-a586-9dd2f446867a.jpg)
 
