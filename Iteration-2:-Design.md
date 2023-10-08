@@ -42,11 +42,8 @@ Key use-cases explained as sequence diagrams (a few of them) to identify key com
 
 
 ## 9. Initial code:
-* For this iteration the goals are to get everyone with a good development environment, getting familiar with the development stack you are using, and writing initial code.
-* If you want to write some prototyping code to test some library or framework you are using, put it in a special spot in your Github repository, for example in a prototyping/ directory.
-* You are required to have at least something there, including a hundred (or more) lines of original code. Please add a sentence or two to the wiki under this heading describing your initial implementation.
-* All members of the group need to be able to have the dev stack stood up on their own development platform.
-* Everyone will also need to make at least one commit to the GitHub repo for the group. If it is just a line in the readme so be it, but you need to have checked out the repo on your own computer and made the change there, don't just use the GitHub interface to edit.
+* Josh - The code I have so far is Swift code for the iPhone client that uploads patient data to the database. This will involve the patient login, background uploads, and HealthKit integration.
+
 
 ## 10. Project Timeline:
 https://docs.google.com/spreadsheets/d/1pTfUlz-M-5yAy4KIZiul3WzCFUBfKpo2IfmnTp-5J5M/edit#gid=0
