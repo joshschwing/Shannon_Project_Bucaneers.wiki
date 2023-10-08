@@ -40,6 +40,9 @@ Key use-cases explained as sequence diagrams (a few of them) to identify key com
 ## 8. UML Class diagram(s):
 ![ShannonClassDiagram](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/d587ba27-4b47-44c2-9493-b9691c9c89ae)
 
+## 9. Sequence diagram(s):
+![Login Sequence](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/118304862/50cf56dc-c17b-4276-b6cd-8f983b18ac73)
+![Copy of Login Sequence](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/118304862/82d83142-f4a0-4b8b-afdd-45efe99fcd5a)
 
 ## 9. Initial code:
 * Josh - The code I have so far is Swift code for the iPhone client that uploads patient data to the database. This will involve the patient login, background uploads, and HealthKit integration.
