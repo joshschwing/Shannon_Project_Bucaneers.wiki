@@ -47,5 +47,4 @@ The goal of this application is to make it easier for Shannon Health to be able 
 
 
 ## 10. Project Timeline:
-https://docs.google.com/spreadsheets/d/1pTfUlz-M-5yAy4KIZiul3WzCFUBfKpo2IfmnTp-5J5M/edit#gid=0
-![image](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/94d568c1-1dc6-40a8-ad25-7da26456b3e1)
+Project timeline will be seen in Project section.
