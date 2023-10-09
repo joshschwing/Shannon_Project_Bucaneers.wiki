@@ -43,6 +43,7 @@ The goal of this application is to make it easier for Shannon Health to be able 
 
 ## 9. Initial code:
 * Josh - The code I have so far is Swift code for the iPhone client that uploads patient data to the database. This will involve the patient login, background uploads, and HealthKit integration.
+* Devoux - The code includes HTML, CSS, JavaScript of the Login, Create Account and some of the Dashboard code.
 
 
 ## 10. Project Timeline:
