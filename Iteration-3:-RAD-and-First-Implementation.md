@@ -1,27 +1,27 @@
 # Introduction
-## Purpose of the system
-## Scope of the system
-## Objectives and success criteria of the project
-## Definitions, acronyms, and abbreviations
-## References
-## Overview
+## i. Purpose of the system
+## ii. Scope of the system
+## iii. Objectives and success criteria of the project
+## iv. Definitions, acronyms, and abbreviations
+## v.References
+## vi. Overview
 # Current system
 # Proposed system
-## Overview
-## Functional requirements
-## Non functional requirements
-### Usability
-### Reliability
-### Performance
-### Supportability
-### Implementation
-### Interface
-### Packaging
-### Legal
-## System models
-### Scenarios
-### Use case model
-### Object model
-### Dynamic model
-### User interface—navigational paths and screen mock-ups
+## i. Overview
+## ii. Functional requirements
+## iii. Non functional requirements
+### a. Usability
+### b. Reliability
+### c. Performance
+### d. Supportability
+### e. Implementation
+### f. Interface
+### g. Packaging
+### h. Legal
+## iv. System models
+### a. Scenarios
+### b. Use case model
+### c. Object model
+### d. Dynamic model
+### e. User interface—navigational paths and screen mock-ups
 # Glossary
