@@ -29,21 +29,14 @@ We are developing an application that collects, analyzes, and sorts user health 
 ### i. Overview
 ### ii. Functional requirements
 ### iii. Non functional requirements
-a. Usability
-
-b. Reliability
-
-c. Performance
-
-d. Supportability
-
-e. Implementation
-
-f. Interface
-
-g. Packaging
-
-h. Legal
+# a. Usability: Shannon employees get to log in from a separate page. User can reset password and new users will be redirected to crate an account. 
+# b. Reliability: The user should be able to create an account, return to the login page, and access their account within minutes. Webpages return back to the login if any error occur to assure the safety of information and data.
+c. Performance: Real time notifications and data updates will be required to stay up to date with current data.
+d. Supportability: The goal of this web application is to be easy to navigate and use, but also easy to maintain. The app will be dynamic in nature and easy to access. The application will be easy to use on any web browser.
+e. Implementation: Must be able to run on all web browsers especially google chrome and Microsoft Edge.
+f. Interface: The interface of this application will be created using Visual Studio Code. All webpages can be used by the user to navigate the application. Firebase Console is the primary web-based interface for managing our project data. 
+h. Packaging: The delivery of this project will be in the form of a web based application. A platform like Docker will be used to gather all files to provide the full deliverable.
+i. Legal: Our project uses "open source software" that doesn't include any licenses as of yet. User data will be encrypted to ensure sensitive user information is safe from possible attackers. All other credit will be given where it is due to avoid copyright infringement. 
 ### iv. System models
 a. Scenarios
 
