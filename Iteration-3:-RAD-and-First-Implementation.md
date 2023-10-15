@@ -29,8 +29,8 @@ We are developing an application that collects, analyzes, and sorts user health 
 ### i. Overview
 ### ii. Functional requirements
 ### iii. Non functional requirements
-# a. Usability: Shannon employees get to log in from a separate page. User can reset password and new users will be redirected to crate an account. 
-# b. Reliability: The user should be able to create an account, return to the login page, and access their account within minutes. Webpages return back to the login if any error occur to assure the safety of information and data.
+a. Usability: Shannon employees get to log in from a separate page. User can reset password and new users will be redirected to crate an account. 
+b. Reliability: The user should be able to create an account, return to the login page, and access their account within minutes. Webpages return back to the login if any error occur to assure the safety of information and data.
 c. Performance: Real time notifications and data updates will be required to stay up to date with current data.
 d. Supportability: The goal of this web application is to be easy to navigate and use, but also easy to maintain. The app will be dynamic in nature and easy to access. The application will be easy to use on any web browser.
 e. Implementation: Must be able to run on all web browsers especially google chrome and Microsoft Edge.
