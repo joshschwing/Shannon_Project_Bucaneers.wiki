@@ -67,3 +67,5 @@ d. Dynamic model
 
 e. User interface—navigational paths and screen mock-ups
 # 4. Glossary
+* **Shannon Health Sync:** A system developed to monitor and protect health data from Apple Watch for both patients and healthcare providers
+* **Apple Watch health data:** information collected from Apple Watch devices, typically consisting of health and fitness metrics
