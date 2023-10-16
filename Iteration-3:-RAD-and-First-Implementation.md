@@ -27,6 +27,7 @@ We are developing an application that collects, analyzes, and sorts user health 
 # 2. Current system
 # 3. Proposed system
 ### i. Overview
+The goal of our system is to allow healthcare workers to monitor patience though a dashboard. This dashboard will display the patients heartrate, blood oxygen level, and overall determine the patience current condition. This dashboard will be updated via the patient's apple watch health data allowing healthcare workers to receive live data. In addition the system proposed will allow healthcare workers to contact or send EMTS to patients should the need arise.
 ### ii. Functional requirements
 Fr1. Allow healthcare workers to create account in order to view dashboard
 
