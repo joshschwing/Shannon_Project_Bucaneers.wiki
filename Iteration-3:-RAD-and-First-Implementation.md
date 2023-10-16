@@ -28,6 +28,17 @@ We are developing an application that collects, analyzes, and sorts user health 
 # 3. Proposed system
 ### i. Overview
 ### ii. Functional requirements
+Fr1. Allow healthcare workers to create account in order to view dashboard
+
+Fr2. System should allow for password resets
+
+Fr3. Dashboard should Allow healthcare workers to monitor patients vitals
+
+Fr4. Should Allow Patient to give consent to share their health information
+
+Fr5. System Should Allow healthcare workers to contact patient 
+
+Fr6. System Should Allow healthcare workers to sends EMTS should a critical patient have life-threatening vitals
 ### iii. Non functional requirements
 a. Usability: Shannon employees get to log in from a separate page. User can reset password and new users will be redirected to crate an account. 
 
