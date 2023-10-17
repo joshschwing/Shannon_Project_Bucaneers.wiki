@@ -69,7 +69,20 @@ c. Object model
 d. Dynamic model
 
 e. User interface—navigational paths and screen mock-ups
-
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f3bd764b-2a84-462d-86c3-918400251213" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/539b8bee-a9fa-4097-aa55-9afd19c1c8c8" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/7f30be02-8221-4c3b-afa3-ed5edcd3faf8" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/0c1cf75b-2458-41e6-b45e-471a8101d427" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/c1d27d98-31ee-4554-a084-4770a5912001" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/14316950-ebab-47be-ba83-9f51c5c2c9f3" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/6e547236-f6f0-4d20-88b1-29af6a175388" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/ce9be270-9873-4aa6-9e30-a51921f0dff2" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e418e022-c1be-450d-9de8-1ae249358b3b" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/3c0ddba1-226e-49e8-9dc7-d46880ce294c" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f624f70e-9ad2-411b-920e-5dca4a45fc53" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/9924556a-b2ee-48df-a7d6-67e9645d58e1" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/7447d5ff-45bf-4716-adf3-9602235792bd" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/5c8c934f-3d51-4554-bd11-7bcb94baf2e1" width = "300">
 # 4. Glossary
 * **Apple HealthKit:** An API developed by Apple that lets developers create health and fitness apps that can share data with the official IOS Health application
 * **Apple Watch health data:** information collected from Apple Watch devices, typically consisting of health and fitness metrics
