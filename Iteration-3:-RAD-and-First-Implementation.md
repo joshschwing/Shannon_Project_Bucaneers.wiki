@@ -63,6 +63,7 @@ h. Legal: Our project uses "open source software" that doesn't include any licen
 a. Scenarios
 
 b. Use case model
+![270828957-f3356cc2-ff2a-4fa9-a586-9dd2f446867a-2](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/39e3ced9-ac99-4073-9f2e-ce412ef7d16b)
 
 c. Object model
 
