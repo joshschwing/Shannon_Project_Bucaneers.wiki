@@ -61,9 +61,11 @@ h. Legal: Our project uses "open source software" that doesn't include any licen
 
 ### iv. System models
 a. Scenarios
+
 ![Scenario RAD](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/c31c7771-1c8f-4037-9d6e-b614f6e4a15c)
 
 b. Use case model
+
 ![270828957-f3356cc2-ff2a-4fa9-a586-9dd2f446867a-2](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/39e3ced9-ac99-4073-9f2e-ce412ef7d16b)
 
 c. Object model
@@ -71,6 +73,7 @@ c. Object model
 ![273403149-d587ba27-4b47-44c2-9493-b9691c9c89ae](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/3ea21dc1-d877-4392-9637-1b15dcb664b9)
 
 d. Dynamic model
+
 ![273475006-50cf56dc-c17b-4276-b6cd-8f983b18ac73](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/28717d15-f97a-4017-9e5d-741cb6a7a449)
 ![273474972-82d83142-f4a0-4b8b-afdd-45efe99fcd5a](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f2d28bde-97d7-4bfa-8c59-1eed8d516331)
 
