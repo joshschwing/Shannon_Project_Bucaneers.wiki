@@ -65,6 +65,7 @@ a. Scenarios
 b. Use case model
 
 c. Object model
+![Uploading 273403149-d587ba27-4b47-44c2-9493-b9691c9c89ae.jpg…]()
 
 d. Dynamic model
 
