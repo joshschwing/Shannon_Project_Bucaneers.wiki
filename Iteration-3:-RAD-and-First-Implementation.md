@@ -69,6 +69,8 @@ c. Object model
 ![273403149-d587ba27-4b47-44c2-9493-b9691c9c89ae](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/3ea21dc1-d877-4392-9637-1b15dcb664b9)
 
 d. Dynamic model
+![273475006-50cf56dc-c17b-4276-b6cd-8f983b18ac73](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/28717d15-f97a-4017-9e5d-741cb6a7a449)
+![273474972-82d83142-f4a0-4b8b-afdd-45efe99fcd5a](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f2d28bde-97d7-4bfa-8c59-1eed8d516331)
 
 e. User interface—navigational paths and screen mock-ups
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f3bd764b-2a84-462d-86c3-918400251213" height = "400">
