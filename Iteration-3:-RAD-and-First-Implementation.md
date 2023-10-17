@@ -69,6 +69,7 @@ c. Object model
 d. Dynamic model
 
 e. User interface—navigational paths and screen mock-ups
+
 # 4. Glossary
 * **Apple HealthKit:** An API developed by Apple that lets developers create health and fitness apps that can share data with the official IOS Health application
 * **Apple Watch health data:** information collected from Apple Watch devices, typically consisting of health and fitness metrics
