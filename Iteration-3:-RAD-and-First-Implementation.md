@@ -65,6 +65,7 @@ a. Scenarios
 b. Use case model
 
 c. Object model
+
 ![273403149-d587ba27-4b47-44c2-9493-b9691c9c89ae](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/3ea21dc1-d877-4392-9637-1b15dcb664b9)
 
 d. Dynamic model
