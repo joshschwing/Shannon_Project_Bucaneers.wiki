@@ -1,12 +1,12 @@
-# Introduction
+# 1. Introduction
 ### Purpose of the system
 ### Scope of the system
 ### Objectives and success criteria of the project
 ### Definitions, acronyms, and abbreviations
 ### References
 ### Overview
-# Current system
-# Proposed system
+# 2. Current system
+# 3. Proposed system
 ### Overview
 ### Functional requirements
 ### Non functional requirements
@@ -36,4 +36,4 @@ Object model
 Dynamic model
 
 User interface—navigational paths and screen mock-ups
-# Glossary
+# 4. Glossary
