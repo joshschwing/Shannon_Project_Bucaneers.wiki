@@ -1,10 +1,10 @@
 # Introduction
-### Purpose of the system
-### Design goals
-### Definitions, acronyms, and abbreviations
-### References
-### Overview
-# Proposed software architecture
+### i. Purpose of the system
+### ii. Design goals
+### iii. Definitions, acronyms, and abbreviations
+### iv. References
+### v. Overview
+# vi. Proposed software architecture
 ### Overview
 Subsystem decomposition
 A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
@@ -21,9 +21,9 @@ List and describe the boundary conditions: startup, shutdown, and error behavior
 # Subsystem services
 UML Class Diagram for each subsystem in 3.ii
 # Glossary
-Appendix. Project Plan
+# Appendix. Project Plan
 
-Project tasks (product backlog) and time needed to implement with a deadline.
-Reference.
+# Project tasks (product backlog) and time needed to implement with a deadline.
+# Reference.
 
 [SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
