@@ -6,8 +6,7 @@
 ### v. Overview
 # vi. Proposed software architecture
 ### Overview
-Subsystem decomposition
-A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
+![UMLPackage2 drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/b44fc839-c847-428a-a81c-4b721356b3e8)
 ### Hardware/software mapping
 A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
 ### Persistent data management
