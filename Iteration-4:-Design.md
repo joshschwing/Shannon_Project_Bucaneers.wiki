@@ -21,7 +21,22 @@ A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-
 ### vi. Global software control
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 ### vii. Boundary conditions
-List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
+Startup Condition: 
+        When a healthcare worker starts the web application, the application builder will run by running the screen manager and html file used to access 
+        the login screen. The user will need to login with a unique id number and password that will be stored in the employee database. If the user is 
+        new, they will need permission to create an account. The user will only be able to access the login subsystem until they're username and password 
+        is verified through firebase. (e.g. Create account, Log in with username and password)
+
+Shutdown Condition:
+        The current user will be able to close to web application by simply closing the window on their browser. The user can also log out via the Log 
+        Out button that can be accessed once the option button is clicked. The current state of the dashboard will be overruled and once the user logs in 
+        again, he will start at the dashboard, but all changes the user made within the subsystems will be saved.
+
+Error behavior:
+        If the current user experiences a error while they are in the dashboard, they will be logged out automatically in order to protect the 
+        confidentiality of user data. If the user experiences a error without the system but rather in a subsystem, they will be redirected back to the 
+        login page to assure all user data is confidential for example when someone might be able to access their computer indirectly.
+
 # Subsystem services
 UML Class Diagram for each subsystem in 3.ii
 # Glossary
