@@ -1,10 +1,10 @@
-# Introduction
+# 1. Introduction
 ### i. Purpose of the system
 ### ii. Design goals
 ### iii. Definitions, acronyms, and abbreviations
 ### iv. References
 ### v. Overview
-# vi. Proposed software architecture
+# 3. Proposed software architecture
 ### Overview
 ![UMLPackage2 drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/b44fc839-c847-428a-a81c-4b721356b3e8)
 ### Hardware/software mapping
