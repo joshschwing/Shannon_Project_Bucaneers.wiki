@@ -12,7 +12,8 @@ A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-
 ### Persistent data management
 A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
 ### Access control and security
-Access matrix, which users access which parts of the software.
+![RWE2 drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/46baa958-0bbf-4bfd-9530-d5169edf83d2)
+
 ### Global software control
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 ### Boundary conditions
