@@ -14,7 +14,7 @@ A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.h
 ### iii. Hardware/software mapping
 A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
 ### iv. Persistent data management
-A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
+![Untitled Diagram drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/18f0ecbb-ba13-498a-a373-4d4acc38ba31)
 ### v. Access control and security
 ![RWE2 drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/46baa958-0bbf-4bfd-9530-d5169edf83d2)
 
