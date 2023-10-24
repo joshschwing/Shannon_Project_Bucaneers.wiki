@@ -59,7 +59,11 @@ Error behavior:
         login page to assure all user data is confidential for example when someone might be able to access their computer indirectly.
 
 # Subsystem services
-UML Class Diagram for each subsystem in 3.ii
+Menu Tab Subsystem
+![Menu-Subsystem](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/20fd314d-49c0-4a77-a9c1-ad7e87556d64)
+Patient Search Subsystem (search field and results page)
+![Patient-Search](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/2a08f953-d865-43d7-91de-f455cc29b366)
+
 # Glossary
 # Appendix. Project Plan
 [just insert screenshot of GitHub project]
