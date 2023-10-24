@@ -25,6 +25,9 @@ Healthcare providers will have a web platform that dynamically adapts between mo
 Our health data sync solution will provide useful tools for both patients and healthcare providers. This helps patients help their doctors help them, by always providing up to date, accurate health data from many fields, like heart rate, time spent standing, ECG, falls, and many other Apple Watch collectable data. Doctors can use this data from their patients’ everyday lives to gain a wholer idea of their health, their activity, and how to treat and take care of them.
 # 3. Proposed software architecture
 ### i. Overview
+Our system will consist of a few different databases. These databases are interacted differently across 2 types of accounts, Patient, and Healthcare provider (HCP). Patient accounts will link to a specific database profile, and will also constantly upload data to the database, through the patient side app. This will happen automatically. HCP accounts will have the ability moreso to access and view data, though some editable information will be available. This includes viewing patient health collection records, and viewing things like their own account info. They will also have some edit permission, such as change in the queue of patient alerts of if some notification has been enacted upon yet.
+
+Parts of our system should work separately, so long as the data they need to access is present in the database, but functionally, they would not be used except for as a whole product. All parts will need live access to the database in order to function, though. All parts should also act with an account access necessary to interact the database in any meaningful way.
 
 
 ### ii. Subsystem decomposition
