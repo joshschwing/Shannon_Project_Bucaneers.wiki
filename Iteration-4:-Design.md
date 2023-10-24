@@ -68,5 +68,26 @@ Patient Search Subsystem (search field and results page)
 ![Patient-Search](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/2a08f953-d865-43d7-91de-f455cc29b366)
 
 # Glossary
+* **Apple HealthKit:** An API developed by Apple that lets developers create health and fitness apps that can share data with the official IOS Health application
+* **Apple Watch health data:** information collected from Apple Watch devices, typically consisting of health and fitness metrics
+* **Automatic background uploads:** Data from the Apple Watch is sent to the Shannon Health Sync system without user intervention
+* **Docker:** A platform that enables developers to create, deploy, and run applications in containers
+* **EHR System:** Electronic Health Record System, which is a digital version of a patient's traditional paper chart
+* **Firebase Console:** A platform developed by Google backend services, including database storage
+* **Functional requirements:** Statements about what the system should do. For Shannon Health Sync, these involve features related to accounts, dashboards, and patient monitoring
+* **Google Firebase:** A platform developed by Google for creating mobile and web applications
+* **HIPAA:** Health Insurance Portability and Accountability Act, a US law designed to provide privacy standards to protect patients' medical records and other health information
+* **Implementation:** The process of making a system operational
+* **Interface:** The point where two systems or subjects meet and interact
+* **Non-functional requirements:** These define the system's properties and constraints, including usability, reliability, and performance
+* **Open source software:** Software that comes with a license allowing users to view, modify, and distribute the code
+* **Performance:** How well a system accomplishes its designated functions
+* **Reliability:** The ability of a system to perform consistently under specific conditions
+* **Shannon Data Storage and Security compliance:** The adherence to guidelines and standards set by Shannon for storing and securing data
+* **Shannon Health Sync:** A system developed to monitor and protect health data from Apple Watch for both patients and healthcare providers
+* **Supportability:** The ease with which a system can be maintained and supported
+* **Usability:** The ease of use and learnability of a system or interface
+* **User-friendly interface:** An interface that is intuitive and easy for users to navigate and use
+* **Visual Studio Code:** A code editor developed by Microsoft
 # Appendix. Project Plan
 [just insert screenshot of GitHub project]
