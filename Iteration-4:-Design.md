@@ -43,6 +43,4 @@ UML Class Diagram for each subsystem in 3.ii
 # Appendix. Project Plan
 
 # Project tasks (product backlog) and time needed to implement with a deadline.
-# Reference.
-
-[SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
+[just insert screenshot of GitHub project]
