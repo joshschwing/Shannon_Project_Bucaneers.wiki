@@ -90,4 +90,4 @@ Patient Search Subsystem (search field and results page)
 * **User-friendly interface:** An interface that is intuitive and easy for users to navigate and use
 * **Visual Studio Code:** A code editor developed by Microsoft
 # Appendix. Project Plan
-[just insert screenshot of GitHub project]
+![Screen Shot 2023-10-23 at 10 58 34 PM](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/2d452f62-2ee5-419a-b3f8-fa6d04934140)
