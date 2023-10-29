@@ -38,7 +38,7 @@ A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-
 ![Untitled Diagram drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/18f0ecbb-ba13-498a-a373-4d4acc38ba31)
 ### v. Access control and security
 ![RWE2 drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/46baa958-0bbf-4bfd-9530-d5169edf83d2)
-
+*It is very important that HPI(protected health information) is protected as per HIPPA regulation. This means that HPI being transferred from each system should be encrypted. 
 ### vi. Global software control
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 ### vii. Boundary conditions
