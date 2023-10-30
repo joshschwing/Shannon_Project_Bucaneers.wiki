@@ -1,3 +1,5 @@
+# Team: Bucaneers
+# Members: Josh Schwing, Devoux Deysel, Tony Garcia, Adian Acosta
 # 1. Introduction
 ### i. Purpose of the system
 The purpose of this system is to provide patients with a seamless, hassle-free way to send important health data to their doctors and healthcare providers, and a quick, smart solution for those healthcare providers to analyze, sort, and receive alerts about concerning data.
