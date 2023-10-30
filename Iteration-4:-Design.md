@@ -68,6 +68,14 @@ Patient Search Subsystem (search field and results page)
 
 ![Patient-Search](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/2a08f953-d865-43d7-91de-f455cc29b366)
 
+Patient Profile Subsystem
+
+<img width="813" alt="Screenshot 2023-10-29 at 10 46 04 PM" src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/118304862/b5c384b9-0f96-4397-ba47-68727e29c299">
+
+Urgent Alert Subsystem
+
+<img width="258" alt="Screenshot 2023-10-29 at 10 47 42 PM" src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/118304862/6a11507d-a3ab-45bb-afb4-ebf9b9ca022a">
+
 # Glossary
 * **Apple HealthKit:** An API developed by Apple that lets developers create health and fitness apps that can share data with the official IOS Health application
 * **Apple Watch health data:** information collected from Apple Watch devices, typically consisting of health and fitness metrics
