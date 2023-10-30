@@ -33,7 +33,8 @@ Parts of our system should work separately, so long as the data they need to acc
 ### ii. Subsystem decomposition
 ![UMLPackage2 drawio (2)](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/ef74f3c4-0d91-49ea-9e7b-0ff73a3fb840)
 ### iii. Hardware/software mapping
-A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
+![Deployment diagram drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/068a12a9-69fe-43aa-aabf-fc18bf603163)
+
 ### iv. Persistent data management
 ![Untitled Diagram drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/18f0ecbb-ba13-498a-a373-4d4acc38ba31)
 ### v. Access control and security
