@@ -28,8 +28,6 @@ standards to protect patients' medical records and other health information
 * [Apple Healthkit Docs](https://developer.apple.com/documentation/healthkit)
 ### vi. Overview
 We are developing an application that collects, analyzes, and sorts user health data. This can be manually searched, but the processing of this data will do this job most of the time, bringing the most important and urgent data to the forefront, while also allowing a dataset for healthcare providers to evaluate before, and during patient visits.
-# 2. Current system
-Our current system is to fill in a niche that is not currently occupied by any Shannon service. That is, a database program that collects patient smartwatch health data, processes it, and decides which data requires urgent or eventual attention. Our goal in this is to end up with a fast, easy to use frontend, with a scaleable backend that accurately and quickly sorts incoming patient data, so as to allow healthcare workers to respond immediately to potential emergencies.
 
 # 3. Proposed system
 ### i. Overview
