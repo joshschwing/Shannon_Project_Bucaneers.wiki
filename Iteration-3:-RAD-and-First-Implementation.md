@@ -80,8 +80,6 @@ d. Dynamic model
 ![273474972-82d83142-f4a0-4b8b-afdd-45efe99fcd5a](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f2d28bde-97d7-4bfa-8c59-1eed8d516331)
 
 e. User interface—navigational paths and screen mock-ups
-![Desktop-UI-Patient-Profile](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/22d30cfb-c902-432a-899d-859622c18572)
-
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/6fa95be7-0997-45c8-a515-492cfcee0f57" height = "400">
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/889583d9-55f7-412d-b465-67b75ec6a294" height = "400">
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/d257dfae-c90a-49a9-abe8-5c07737440f0" height = "400">
