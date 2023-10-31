@@ -20,6 +20,8 @@ The goal in this project is not to make an all in one solution, but rather to ha
 * Dashboard – our “home page” or landing screen where the health care provider ends up after login, with quick access to important shortcuts, and important data preview
 * “iOS Side” – the iPhone app the patient will be using that uploads their collected health data, silently in the background
 * EHR System – Electronic Health Record System
+* HIPAA: Health Insurance Portability and Accountability Act, a US law designed to provide privacy
+standards to protect patients' medical records and other health information
 
 ### v. References
 * [Google Firebase Docs](https://firebase.google.com/docs)
