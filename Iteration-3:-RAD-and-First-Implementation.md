@@ -80,13 +80,15 @@ d. Dynamic model
 ![273474972-82d83142-f4a0-4b8b-afdd-45efe99fcd5a](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f2d28bde-97d7-4bfa-8c59-1eed8d516331)
 
 e. User interface—navigational paths and screen mock-ups
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/f3bd764b-2a84-462d-86c3-918400251213" height = "400">
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/539b8bee-a9fa-4097-aa55-9afd19c1c8c8" height = "400">
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/7f30be02-8221-4c3b-afa3-ed5edcd3faf8" height = "400">
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/0c1cf75b-2458-41e6-b45e-471a8101d427" height = "400">
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/c1d27d98-31ee-4554-a084-4770a5912001" height = "400">
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/14316950-ebab-47be-ba83-9f51c5c2c9f3" height = "400">
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/6e547236-f6f0-4d20-88b1-29af6a175388" height = "400">
+![Desktop-UI-Patient-Profile](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/22d30cfb-c902-432a-899d-859622c18572)
+
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/6fa95be7-0997-45c8-a515-492cfcee0f57" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/889583d9-55f7-412d-b465-67b75ec6a294" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/d257dfae-c90a-49a9-abe8-5c07737440f0" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/00bb868c-4001-4bd1-ad37-190ff69403a3" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/4cd8ab77-67ab-4320-8956-e8edf5d2ed69" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/c7b22e19-1b8d-479d-ba22-a0b82bdf7a56" height = "400">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/22d30cfb-c902-432a-899d-859622c18572" height = "400">
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/ce9be270-9873-4aa6-9e30-a51921f0dff2" width = "300">
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e418e022-c1be-450d-9de8-1ae249358b3b" width = "300">
 <img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/3c0ddba1-226e-49e8-9dc7-d46880ce294c" width = "300">
