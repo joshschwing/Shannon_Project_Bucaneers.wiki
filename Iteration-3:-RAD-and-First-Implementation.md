@@ -33,17 +33,35 @@ We are developing an application that collects, analyzes, and sorts user health 
 ### i. Overview
 The goal of our system is to allow healthcare workers to monitor patients though a dashboard. This dashboard will display the patients heartrate, blood oxygen level, and overall determine the patient's current condition. This dashboard will be updated via the patient's apple watch health data allowing healthcare workers to receive live data. In addition the system proposed will allow healthcare workers to contact or send EMTS to patients should the need arise.
 ### ii. Functional requirements
-Fr1. Allow healthcare workers to create account in order to view dashboard
+- Allow healthcare workers to create account in order to view dashboard
 
-Fr2. System should allow for password resets
+- System should allow for password resets
 
-Fr3. Dashboard should Allow healthcare workers to monitor patients vitals
+- Dashboard should allow healthcare workers to monitor patients vitals
 
-Fr4. Should Allow Patient to give consent to share their health information
+- Should allow patient to give consent to share their health information
 
-Fr5. System Should Allow healthcare workers to contact patient 
+- System should allow healthcare workers to contact patient 
 
-Fr6. System Should Allow healthcare workers to sends EMTS should a critical patient have life-threatening vitals
+- System should allow healthcare workers to sends EMTS should a critical patient have life-threatening vitals
+
+- Healthcare workers should be able to access individual patient profiles, which include medical history and contact information.
+
+- The system should send alerts and notifications to healthcare workers when vital signs are outside of normal ranges or when other predefined conditions are met.
+
+- Healthcare workers should be able to communicate with patients through the system, such as sending messages or making voice or video calls. (most probably a feature that shannon could add via the ShannonApp)
+
+- The system should provide historical data and trend analysis for each patient, helping healthcare workers track the patient's health over time.
+
+- Patients already have access to their data since they can go into the apple health app where all data is collected and viewed.
+
+- Scalability: The system should be designed to scale to accommodate a growing number of patients and healthcare workers.
+
+- Data Backups and Disaster Recovery: The system should have regular data backups and a disaster recovery plan to ensure data integrity and availability. 
+
+- The system should provide user support and training resources for healthcare workers to effectively use the platform. 
+
+- System should generate reports of user data that will be displayed whenever a user clicks on a patients name after using the name search.
 ### iii. Non functional requirements
 a. Usability: Shannon employees get to log in from a separate page. User can reset password and new users will be redirected to crate an account. 
 
