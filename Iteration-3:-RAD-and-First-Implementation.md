@@ -1,3 +1,5 @@
+# Team: Bucaneers
+## Members: Josh Schwing, Devoux Deysel, Tony Garcia, Adian Acosta
 # 1. Introduction
 ### i. Purpose of the system
 The purpose of Shannon Health Sync is to provide monitoring and protection of Apple Watch health data, to assist both patients, and healthcare providers.
