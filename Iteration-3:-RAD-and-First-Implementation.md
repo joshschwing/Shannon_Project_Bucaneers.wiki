@@ -90,7 +90,8 @@ b. Use case model
 
 c. Object model
 
-![ShannonClassDiagram drawio (2)](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/e1e4e8f7-b8ee-472f-9bc5-b058b747881a)
+![ShannonClassDiagram drawio (3)](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/0c4283c4-28d1-4d86-bbe3-a1d2b7cde6c5)
+
 
 d. Dynamic model
 
