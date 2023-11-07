@@ -40,6 +40,6 @@ List the code structure (GitHub subfolders) here with brief description of each 
 
 # Glossary
 
-Appendix. Project Plan
+# Appendix. Project Plan
 
 Project tasks (product backlog) and time needed to implement with a deadline. Include a snapshot view of the roadmap from project timeline.
