@@ -1,3 +1,5 @@
+# Team: Bucaneers
+## Members: Josh Schwing, Devoux Deysel, Tony Garcia, Adian Acosta
 # 1. Introduction
 ### i. Purpose of the system
 ### ii. Design goals
