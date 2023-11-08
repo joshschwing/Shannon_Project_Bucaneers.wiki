@@ -38,7 +38,7 @@ Parts of our system should work separately, so long as the data they need to acc
 ![Deployment diagram drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/068a12a9-69fe-43aa-aabf-fc18bf603163)
 
 ### iv. Persistent data management
-![image](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/84b163b9-ef04-42f5-87ef-9b98e402db73)
+![drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/60ba9b10-91ea-4a1f-a4db-bada1caadc0f)
 ### v. Access control and security
 ![RWE2 drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/46baa958-0bbf-4bfd-9530-d5169edf83d2)
 *It is very important that HPI(protected health information) is protected as per HIPPA regulation. This means that HPI being transferred from each system should be encrypted. 
