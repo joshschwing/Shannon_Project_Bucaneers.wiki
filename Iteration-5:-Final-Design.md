@@ -27,40 +27,77 @@ Healthcare providers will have a web platform that dynamically adapts between mo
 Our health data sync solution will provide useful tools for both patients and healthcare providers. This helps patients help their doctors help them, by always providing up to date, accurate health data from many fields, like heart rate, time spent standing, ECG, falls, and many other Apple Watch collectable data. Doctors can use this data from their patients’ everyday lives to gain a wholer idea of their health, their activity, and how to treat and take care of them.
 # 3. Proposed software architecture
 ### i. Overview
+Our system will consist of a few different databases. These databases are interacted differently across 2 types of accounts, Patient, and Healthcare provider (HCP). Patient accounts will link to a specific database profile, and will also constantly upload data to the database, through the patient side app. This will happen automatically. HCP accounts will have the ability moreso to access and view data, though some editable information will be available. This includes viewing patient health collection records, and viewing things like their own account info. They will also have some edit permission, such as change in the queue of patient alerts of if some notification has been enacted upon yet.
+
+Parts of our system should work separately, so long as the data they need to access is present in the database, but functionally, they would not be used except for as a whole product. All parts will need live access to the database in order to function, though. All parts should also act with an account access necessary to interact the database in any meaningful way.
+
 ### ii. Subsystem decomposition
 
-A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
+ip
 
 ### iii. Hardware/software mapping
 
-A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
+![Deployment diagram drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/068a12a9-69fe-43aa-aabf-fc18bf603163)
 
 ### iv. Persistent data management
 
-A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
+ip
 
 ### v. Access control and security
 
-Access matrix, which users access which parts of the software.
+ip
 
 ### vi. Global software control
 
-Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
+Updated information gathered from the apple watch should be instantly uploaded to the database so that healthcare providers can view the current data. The alert system should be synched with health collection records so that if a patient crosses a health metric threshold an immediate notification will be generated for the responsible health care providers.
 
 ### vii. Boundary conditions
 
-List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
+Startup Condition: 
+        When a healthcare worker starts the web application, the application builder will run by running the screen manager and html file used to access 
+        the login screen. The user will need to login with a unique id number and password that will be stored in the employee database. If the user is 
+        new, they will need permission to create an account. The user will only be able to access the login subsystem until they're username and password 
+        is verified through firebase. (e.g. Create account, Log in with username and password)
+
+Shutdown Condition:
+        The current user will be able to close to web application by simply closing the window on their browser. The user can also log out via the Log 
+        Out button that can be accessed once the option button is clicked. The current state of the dashboard will be overruled and once the user logs in 
+        again, he will start at the dashboard, but all changes the user made within the subsystems will be saved.
+
+Error behavior:
+        If the current user experiences a error while they are in the dashboard, they will be logged out automatically in order to protect the 
+        confidentiality of user data. If the user experiences a error without the system but rather in a subsystem, they will be redirected back to the 
+        login page to assure all user data is confidential for example when someone might be able to access their computer indirectly.
 
 # 4. Subsystem services
 
-[UML Class Diagram](https://sparxsystems.com/resources/tutorials/uml2/class-diagram.html) for each subsystem in 3.ii
+ip
 
 # 5. Implementation
 
-List the code structure (GitHub subfolders) here with brief description of each subfolder, and main responsible developers for each.
+ip
 
 # Glossary
-
+* **Apple HealthKit:** An API developed by Apple that lets developers create health and fitness apps that can share data with the official IOS Health application
+* **Apple Watch health data:** information collected from Apple Watch devices, typically consisting of health and fitness metrics
+* **Automatic background uploads:** Data from the Apple Watch is sent to the Shannon Health Sync system without user intervention
+* **Docker:** A platform that enables developers to create, deploy, and run applications in containers
+* **EHR System:** Electronic Health Record System, which is a digital version of a patient's traditional paper chart
+* **Firebase Console:** A platform developed by Google backend services, including database storage
+* **Functional requirements:** Statements about what the system should do. For Shannon Health Sync, these involve features related to accounts, dashboards, and patient monitoring
+* **Google Firebase:** A platform developed by Google for creating mobile and web applications
+* **HIPAA:** Health Insurance Portability and Accountability Act, a US law designed to provide privacy standards to protect patients' medical records and other health information
+* **Implementation:** The process of making a system operational
+* **Interface:** The point where two systems or subjects meet and interact
+* **Non-functional requirements:** These define the system's properties and constraints, including usability, reliability, and performance
+* **Open source software:** Software that comes with a license allowing users to view, modify, and distribute the code
+* **Performance:** How well a system accomplishes its designated functions
+* **Reliability:** The ability of a system to perform consistently under specific conditions
+* **Shannon Data Storage and Security compliance:** The adherence to guidelines and standards set by Shannon for storing and securing data
+* **Shannon Health Sync:** A system developed to monitor and protect health data from Apple Watch for both patients and healthcare providers
+* **Supportability:** The ease with which a system can be maintained and supported
+* **Usability:** The ease of use and learnability of a system or interface
+* **User-friendly interface:** An interface that is intuitive and easy for users to navigate and use
+* **Visual Studio Code:** A code editor developed by Microsoft
 # Appendix. Project Plan
 
-Project tasks (product backlog) and time needed to implement with a deadline. Include a snapshot view of the roadmap from project timeline.
