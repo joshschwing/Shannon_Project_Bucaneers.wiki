@@ -72,7 +72,13 @@ Error behavior:
 
 # 4. Subsystem services
 
-ip
+Database
+
+Mobile App
+
+Server Control
+
+Web UI
 
 # 5. Implementation
 
