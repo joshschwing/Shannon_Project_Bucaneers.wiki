@@ -41,7 +41,8 @@ ip
 
 ### iv. Persistent data management
 
-ip
+![drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/104157021/e2bc24ad-4a78-42cc-b639-f8f616a4118b)
+
 
 ### v. Access control and security
 
