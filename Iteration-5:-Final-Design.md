@@ -102,3 +102,4 @@ ip
 * **Visual Studio Code:** A code editor developed by Microsoft
 # Appendix. Project Plan
 
+<img width="1120" alt="Screenshot 2023-11-07 at 7 29 20 PM" src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e9886153-e8e3-439b-8a08-5515f478319a">
