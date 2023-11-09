@@ -74,7 +74,11 @@ Error behavior:
 
 Database
 
+![Subsystem-Database](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/ce2cf795-d2e0-4d8c-98d6-712846fb4cb5)
+
 Mobile App
+
+![Subsystem-Mobile-App](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/ef63c03f-10fb-4d48-b85d-e22a3d47488a)
 
 Server Control
 
