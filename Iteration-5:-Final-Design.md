@@ -119,5 +119,5 @@ Test-branch - README, VSCode, and swift files implemented by all.
 * **User-friendly interface:** An interface that is intuitive and easy for users to navigate and use
 * **Visual Studio Code:** A code editor developed by Microsoft
 # Appendix. Project Plan
+<img width="1096" alt="Screenshot 2023-11-08 at 9 27 02 PM" src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/234586a2-d03b-4088-bfa4-0d76a1a658b7">
 
-<img width="1120" alt="Screenshot 2023-11-07 at 7 29 20 PM" src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e9886153-e8e3-439b-8a08-5515f478319a">
