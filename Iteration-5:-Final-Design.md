@@ -82,7 +82,10 @@ Web UI
 
 # 5. Implementation
 
-ip
+Main (Defualt branch):
+ - Iphone App: Contains all swift and firebase files to run the app on iphones. Josh will be responsible for most of the swift files using X and Mac.
+ - Web App: Contains all swift and firebase files within a subfolder in order to transfer apple health kit data to our web application. All other html, css, and JavaScript files will also be within this subfolder. Devoux and Adian will be responsible for most of the HTML, CSS, and JavaScript code for the Dashboard and Login pages.
+Test-branch - README, VSCode, and swift files implemented by all.
 
 # Glossary
 * **Apple HealthKit:** An API developed by Apple that lets developers create health and fitness apps that can share data with the official IOS Health application
