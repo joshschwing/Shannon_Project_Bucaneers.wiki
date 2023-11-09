@@ -46,7 +46,7 @@ Parts of our system should work separately, so long as the data they need to acc
 ### v. Access control and security
 
 ![Matrix drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/76b0a2b6-d191-48a1-8e62-48d56336ae20)
-
+*It is very important that HPI(protected health information) is protected as per HIPPA regulation. This means that HPI being transferred from each system should be encrypted.
 
 ### vi. Global software control
 
