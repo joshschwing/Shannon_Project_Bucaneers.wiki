@@ -77,8 +77,10 @@ Database
 Mobile App
 
 Server Control
+![image](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/118304862/5d735ed3-85bb-4d40-b2fb-b0dbe1613617)
 
 Web UI
+
 
 # 5. Implementation
 
