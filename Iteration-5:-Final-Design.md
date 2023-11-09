@@ -32,8 +32,7 @@ Our system will consist of a few different databases. These databases are intera
 Parts of our system should work separately, so long as the data they need to access is present in the database, but functionally, they would not be used except for as a whole product. All parts will need live access to the database in order to function, though. All parts should also act with an account access necessary to interact the database in any meaningful way.
 
 ### ii. Subsystem decomposition
-
-ip
+![UMLPackage3 drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/7c08f27b-6eb7-4e49-8aad-058b1f75a539)
 
 ### iii. Hardware/software mapping
 
