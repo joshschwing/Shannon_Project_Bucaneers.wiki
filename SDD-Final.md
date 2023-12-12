@@ -84,10 +84,7 @@ Web UI
 
 # 5. Implementation
 
-Main (Defualt branch):
- - iPhone App: Contains all swift and firebase files to run the app on iphones. Josh will be responsible for most of the swift files using X and Mac.
- - Web App: Contains all swift and firebase files within a subfolder in order to transfer apple health kit data to our web application. All other html, css, and JavaScript files will also be within this subfolder. Devoux and Adian will be responsible for most of the HTML, CSS, and JavaScript code for the Dashboard and Login pages.
-Test-branch - README, VSCode, and swift files implemented by all.
+this needs a full write. i will do this with Devoux when we call tomorrow (12/12)
 
 # Glossary
 * **Apple HealthKit:** An API developed by Apple that lets developers create health and fitness apps that can share data with the official IOS Health application
@@ -111,5 +108,3 @@ Test-branch - README, VSCode, and swift files implemented by all.
 * **Usability:** The ease of use and learnability of a system or interface
 * **User-friendly interface:** An interface that is intuitive and easy for users to navigate and use
 * **Visual Studio Code:** A code editor developed by Microsoft
-# Appendix. Project Plan
-<img width="1096" alt="Screenshot 2023-11-08 at 9 27 02 PM" src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/234586a2-d03b-4088-bfa4-0d76a1a658b7">
