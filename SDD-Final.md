@@ -84,7 +84,7 @@ Web UI
 
 # 5. Implementation
 
-this needs a full write. i will do this with Devoux when we call tomorrow (12/12)
+this needs a full rewrite. i will do this with Devoux when we call tomorrow (12/12)
 
 # Glossary
 * **Apple HealthKit:** An API developed by Apple that lets developers create health and fitness apps that can share data with the official IOS Health application
