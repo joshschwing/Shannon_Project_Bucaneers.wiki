@@ -27,9 +27,9 @@ Healthcare providers will have a web platform that dynamically adapts between mo
 Our health data sync solution will provide useful tools for both patients and healthcare providers. This helps patients help their doctors help them, by always providing up to date, accurate health data from many fields, like heart rate, time spent standing, ECG, falls, and many other Apple Watch collectable data. Doctors can use this data from their patients’ everyday lives to gain a wholer idea of their health, their activity, and how to treat and take care of them.
 # 3. Proposed software architecture
 ### i. Overview
-Our system will consist of a few different databases. These databases are interacted differently across 2 types of accounts, Patient, and Healthcare provider (HCP). Patient accounts will link to a specific database profile, and will also constantly upload data to the database, through the patient side app. This will happen automatically. HCP accounts will have the ability moreso to access and view data, though some editable information will be available. This includes viewing patient health collection records, and viewing things like their own account info. They will also have some edit permission, such as change in the queue of patient alerts of if some notification has been enacted upon yet.
+Our system will consist of a few different databases. These databases are interacted differently across 2 types of accounts, Patient, and Healthcare provider (HCP). Patient accounts will link to a specific database profile, and will also constantly upload data to the database, through the patient side app. This will happen automatically. HCP accounts will have the ability to access and view data. This includes viewing patient health collection records.
 
-Parts of our system should work separately, so long as the data they need to access is present in the database, but functionally, they would not be used except for as a whole product. All parts will need live access to the database in order to function, though. All parts should also act with an account access necessary to interact the database in any meaningful way.
+Parts of our system should work separately, so long as the data they need to access is present in the database, but functionally, they would not be used except for as a whole product. All parts will need live access to the database in order to function. All parts should also act with an account access necessary to interact the database in any meaningful way.
 
 ### ii. Subsystem decomposition
 ![UMLPackage3 drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/7c08f27b-6eb7-4e49-8aad-058b1f75a539)
@@ -46,29 +46,22 @@ Parts of our system should work separately, so long as the data they need to acc
 ### v. Access control and security
 
 ![Matrix drawio](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/76b0a2b6-d191-48a1-8e62-48d56336ae20)
-*It is very important that HPI(protected health information) is protected as per HIPPA regulation. This means that HPI being transferred from each system should be encrypted.
+*It is very important that HPI (protected health information) is protected as per HIPPA regulation. This means that HPI being transferred from each system should be encrypted.
 
 ### vi. Global software control
 
-Updated information gathered from the apple watch should be instantly uploaded to the database so that healthcare providers can view the current data. The alert system should be synched with health collection records so that if a patient crosses a health metric threshold an immediate notification will be generated for the responsible health care providers.
+Updated information gathered from HealthKit should be instantly uploaded to the database so that healthcare providers can view the current data. The alert system should be synched with health collection records so that if a patient crosses a health metric threshold an immediate notification will be generated for the responsible health care providers.
 
 ### vii. Boundary conditions
 
 Startup Condition: 
-        When a healthcare worker starts the web application, the application builder will run by running the screen manager and html file used to access 
-        the login screen. The user will need to login with a unique id number and password that will be stored in the employee database. If the user is 
-        new, they will need permission to create an account. The user will only be able to access the login subsystem until they're username and password 
-        is verified through firebase. (e.g. Create account, Log in with username and password)
+        When a healthcare worker starts the web application, the application builder will run by running the screen manager and HTML file used to access the login screen. The user will need to login with their employee email and password that will be stored in the employee database. If the user is new, they will need an account created by application admin. The user will not be able to access the patient data subsystem until their username and password is verified through firebase.
 
 Shutdown Condition:
-        The current user will be able to close to web application by simply closing the window on their browser. The user can also log out via the Log 
-        Out button that can be accessed once the option button is clicked. The current state of the dashboard will be overruled and once the user logs in 
-        again, he will start at the dashboard, but all changes the user made within the subsystems will be saved.
+        The current user will be able to close to web application by simply closing the window on their browser. The user can also log out via the Log Out button that can be accessed once the option button is clicked. The current state of the dashboard will be overruled and once the user logs in again, he will start at the dashboard, but all changes the user made within the subsystems will be saved.
 
 Error behavior:
-        If the current user experiences a error while they are in the dashboard, they will be logged out automatically in order to protect the 
-        confidentiality of user data. If the user experiences a error without the system but rather in a subsystem, they will be redirected back to the 
-        login page to assure all user data is confidential for example when someone might be able to access their computer indirectly.
+        If the current user experiences an error while they are in the dashboard, they will be logged out automatically in order to protect the confidentiality of user data. If the user experiences an error without the system but rather in a subsystem, they will be redirected back to the login page to ensure all user data is confidential for example when someone might be able to access their computer indirectly.
 
 # 4. Subsystem services
 
@@ -92,7 +85,7 @@ Web UI
 # 5. Implementation
 
 Main (Defualt branch):
- - Iphone App: Contains all swift and firebase files to run the app on iphones. Josh will be responsible for most of the swift files using X and Mac.
+ - iPhone App: Contains all swift and firebase files to run the app on iphones. Josh will be responsible for most of the swift files using X and Mac.
  - Web App: Contains all swift and firebase files within a subfolder in order to transfer apple health kit data to our web application. All other html, css, and JavaScript files will also be within this subfolder. Devoux and Adian will be responsible for most of the HTML, CSS, and JavaScript code for the Dashboard and Login pages.
 Test-branch - README, VSCode, and swift files implemented by all.
 
