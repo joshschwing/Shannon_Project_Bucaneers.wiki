@@ -2,7 +2,7 @@
 ## Members: Josh Schwing, Devoux Deysel, Tony Garcia, Adian Acosta
 # 1. Introduction
 ### i. Purpose of the system
-The purpose of Shannon Health Sync is to provide monitoring and protection of Apple Watch health data, to assist both patients, and healthcare providers.
+The purpose of Shannon Health Sync is to provide monitoring and protection of HealthKit data, to assist both patients, and healthcare providers.
 ### ii. Scope of the system
 The goal in this project is not to make an all in one solution, but rather to have a robust, stable system to integrate into an existing one, providing data collection, automated monitoring, and alerts. Some of our main features will be:
 * Automatic, background uploads of patient health data
@@ -31,51 +31,41 @@ We are developing an application that collects, analyzes, and sorts user health 
 
 # 3. Proposed system
 ### i. Overview
-The goal of our system is to allow healthcare workers to monitor patients though a dashboard. This dashboard will display the patients heartrate, blood oxygen level, and overall determine the patient's current condition. This dashboard will be updated via the patient's apple watch health data allowing healthcare workers to receive live data. In addition the system proposed will allow healthcare workers to contact or send EMTS to patients should the need arise.
+The goal of our system is to allow healthcare workers to monitor patients though a dashboard. This dashboard will display the patient's heart rate, blood oxygen level, and overall determine the patient's current condition. This dashboard will be updated through the patient's iPhone via HealthKit, allowing healthcare workers to receive live data. The system's functions will enable healthcare workers to contact or send EMTS to patients should the need arise.
 ### ii. Functional requirements
-- Allow healthcare workers to create account in order to view dashboard
-
-- System should allow for password resets
-
-- Dashboard should allow healthcare workers to monitor patients vitals
+- Dashboard should allow healthcare workers to monitor patient's vitals
 
 - Should allow patient to give consent to share their health information
 
-- System should allow healthcare workers to contact patient 
+- System should provide healthcare workers necessary information to contact patient 
 
-- System should allow healthcare workers to sends EMTS should a critical patient have life-threatening vitals
+- System should enable healthcare workers to contact EMTS when a critical situation appears, such as a patient experiencing life-threatening symptoms
 
 - Healthcare workers should be able to access individual patient profiles, which include medical history and contact information.
 
 - The system should send alerts and notifications to healthcare workers when vital signs are outside of normal ranges or when other predefined conditions are met.
 
-- Healthcare workers should be able to communicate with patients through the system, such as sending messages or making voice or video calls. (most probably a feature that shannon could add via the ShannonApp)
-
 - The system should provide historical data and trend analysis for each patient, helping healthcare workers track the patient's health over time.
-
-- Patients already have access to their data since they can go into the apple health app where all data is collected and viewed.
 
 - Scalability: The system should be designed to scale to accommodate a growing number of patients and healthcare workers.
 
-- Data Backups and Disaster Recovery: The system should have regular data backups and a disaster recovery plan to ensure data integrity and availability. 
-
-- The system should provide user support and training resources for healthcare workers to effectively use the platform. 
+- Data Backups and Disaster Recovery: The system should have regular data backups and a disaster recovery plan to ensure data integrity and availability. This is enabled by the database being able to be exported as a JSON.
 
 - System should generate reports of user data that will be displayed whenever a user clicks on a patients name after using the name search.
 ### iii. Non functional requirements
-a. Usability: Shannon employees get to log in from a separate page. User can reset password and new users will be redirected to crate an account. 
+a. Usability: Shannon employees get to log in from a separate page.
 
-b. Reliability: The user should be able to create an account, return to the login page, and access their account within minutes. Webpages return back to the login if any error occur to assure the safety of information and data.
+b. Reliability: The user should be able to open login page, and access their account within seconds. Webpages return back to the login if any errors occur to ensure the safety of information and data.
 
 c. Performance: Real time notifications and data updates will be required to stay up to date with current data.
 
-d. Supportability: The goal of this web application is to be easy to navigate and use, but also easy to maintain. The app will be dynamic in nature and easy to access. The application will be easy to use on any web browser.
+d. Supportability: The goal of this web application is to be easy to navigate and use, but also easy to maintain. The app will be dynamic in nature and easy to access. The application will be accessible on any web browser.
 
-e. Implementation: Must be able to run on all web browsers especially google chrome and Microsoft Edge.
+e. Implementation: Must be able to run on all current, major web browsers (Latest Chrome, Firefox, Edge, Safari).
 
-f. Interface: The interface of this application will be created using Visual Studio Code. All webpages can be used by the user to navigate the application. Firebase Console is the primary web-based interface for managing our project data. 
+f. Interface: The interface of this application will be written in HTML, CSS, and JavaScript, using Visual Studio Code. All webpages can be used by the user to navigate the application. Firebase Console is the primary web-based interface for managing our project data. Patient side app will be written in SwiftUI using Apple Xcode.
 
-g. Packaging: The delivery of this project will be in the form of a web based application. A platform like Docker will be used to gather all files to provide the full deliverable.
+g. Packaging: The delivery of this project will be in the form of a web based application, and a SwiftUI iPhone application. Hosting will be provided by Google Firebase.
 
 h. Legal: Our project uses "open source software" that doesn't include any licenses as of yet. User data will be encrypted to ensure sensitive user information is safe from possible attackers. All other credit will be given where it is due to avoid copyright infringement. 
 
