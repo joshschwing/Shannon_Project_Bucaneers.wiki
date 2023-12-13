@@ -16,6 +16,6 @@ Final Delivery Links:
 
 [User Manual](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/User-Manual)
 
-Presentation
+[Presentation ](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/Presentation)
 
 Demo Video
