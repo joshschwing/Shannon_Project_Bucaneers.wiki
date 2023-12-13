@@ -14,7 +14,7 @@ Final Delivery Links:
 
 [Installation Guide](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/Installation-Guide)
 
-User Manual
+[User Manual](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/User-Manual)
 
 Presentation
 
