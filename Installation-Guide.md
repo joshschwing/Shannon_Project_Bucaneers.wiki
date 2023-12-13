@@ -5,7 +5,7 @@ Since our database is hosted through Firebase, we have the ability to import and
 A web browser and computer capable of running Firebase web client, a Google Firebase account, and a JSON file to import (available on our GitHub).
 
 ### Instructions:
-1.	Navigate to “Build” in the left sidebar Product categories.
+1.	Navigate to “Build” in the left sidebar under Product categories in your Firebase project.
 2.	Select “Realtime Database”.
   
 ![1](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/bc0b1da6-5550-43be-973e-8ad0cc04b7f2)
