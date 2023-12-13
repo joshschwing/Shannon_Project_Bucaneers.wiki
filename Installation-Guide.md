@@ -1,9 +1,10 @@
 # Database Setup
 Since our database is hosted through Firebase, we have the ability to import and export our database file as a JSON. Though we cannot speak on other database services, we will explain how to import our database setup from our GitHub into your own Firebase project.
 
-### Requirements: A web browser and computer capable of running Firebase web client, a Google Firebase account, and a JSON file to import (available on our GitHub).
+### Requirements:
+A web browser and computer capable of running Firebase web client, a Google Firebase account, and a JSON file to import (available on our GitHub).
 
-Instructions:
+### Instructions:
 1.	Navigate to “Build” in the left sidebar Product categories.
 2.	Select “Realtime Database”.
   
@@ -21,12 +22,13 @@ Instructions:
  
 6.	Select import, confirm the overwrite of your existing (empty) database, and our database should be imported for you to use and edit as you like.
  
-Web App Setup
+# Web App Setup
 Due to the simplicity of running HTML, CSS, and JavaScript code, there are a few different ways you can install/run the web app for our project. The easiest option includes just running the code locally on your computer, but there are also options like hosting it yourself on a GitHub account, or hosting on Firebase since that’s already where your database will be set up. Firebase will be the steps we outline for this guide.
 
-Requirements: A computer with admin access and a command line interface, a Firebase account, and a copy of the HTML, CSS, and JavaScript files you would like to host (available on our GitHub page)
+### Requirements:
+A computer with admin access and a command line interface, a Firebase account, and a copy of the HTML, CSS, and JavaScript files you would like to host (available on our GitHub page)
 
-Instructions:
+### Instructions:
 1.	Navigate to “Hosting” in the left sidebar Product categories.
  
 2.	Click “get started”, and follow the instructions provided by firebase to get your hosting set up.
@@ -41,12 +43,13 @@ a.	Make sure you are navigated to the directory you want to host your web files 
 7.	Once the files you want hosted are moved, run the deploy command provided by Firebase. Your website is now hosted, and the terminal will print the URL so you or anyone can visit the site you’re hosting.
  
  
-iOS App Setup
+# iOS App Setup
 In a real life deployment of our application, it would be posted on the Apple app store and available for download, but since this is a proof of concept project, we are manually sideloading it.
 
-Requirements: A Mac running MacOS 13.5 or later, XCode 15 or later installed, and iPhone on iOS 17 or later with developer mode enable. An apple developer account may be required to sign the app for iOS installation.
+### Requirements:
+A Mac running MacOS 13.5 or later, XCode 15 or later installed, and iPhone on iOS 17 or later with developer mode enable. An apple developer account may be required to sign the app for iOS installation.
 
-Instructions:
+### Instructions:
 1.	On our [Shannon GitHub page](https://github.com/joshschwing/Shannon_Project_Bucaneers), locate the file named “Shannon Health Sync.xcodeproj” and download it.
 2.	Double click this file and it should open in XCode. You are then able to compile it, and run it in the XCode iOS simulator, or follow the next steps to compile and run it on your own device.
  
