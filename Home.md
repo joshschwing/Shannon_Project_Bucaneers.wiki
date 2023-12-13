@@ -12,7 +12,7 @@ Final Delivery Links:
 
 [SDD](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/SDD-Final)
 
-Installation Guide
+[Installation Guide](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/Installation-Guide)
 
 User Manual
 
