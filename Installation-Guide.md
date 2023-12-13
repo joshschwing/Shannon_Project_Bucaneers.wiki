@@ -81,7 +81,7 @@ A Mac running MacOS 13.5 or later, XCode 15 or later installed, and iPhone on iO
 ![3](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/afd3e9d3-6557-4f2d-8096-f0081a86928c)
 
 5.	Your device will complain that the app is not made by a trusted developer. You will need to navigate to iOS general settings, select “VPN and Device Management”. You should see a tab that says “Apple Development: [your email used to compile and sign the app]”. Click this, trust the app.
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/8bdc9753-3075-4d0a-b8f4-9cbeb67b7ecd" width = "300">
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e3fc1180-85fc-4481-a350-44c25c73831e" width = "300">
-<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/71d97349-7125-4320-878b-25f2d71c5b67" width = "300">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/8bdc9753-3075-4d0a-b8f4-9cbeb67b7ecd" width = "250">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e3fc1180-85fc-4481-a350-44c25c73831e" width = "250">
+<img src="https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/71d97349-7125-4320-878b-25f2d71c5b67" width = "250">
 6.	Once the app is trusted, it is fully installed, and you can now run it.
