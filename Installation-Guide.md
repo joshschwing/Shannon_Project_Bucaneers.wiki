@@ -35,10 +35,16 @@ A computer with admin access and a command line interface, a Firebase account, a
 ### Instructions:
 1.	Navigate to “Hosting” in the left sidebar under Product categories in Firebase.
  
+![1](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/4d0c6b1b-40b4-403e-9780-367d191af39a)
+
 2.	Click “get started”, and follow the instructions provided by firebase to get your hosting set up.
  
+![2](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/0a80f2b9-5c72-4bf5-9a61-c7433073e7a0)
+
 3.	Run the terminal command provided by Google to install local side Firebase tools (Command Prompt on Windows, Terminal on Mac or Linux). Please note a picture of expected terminal input and output will be included after the final step.
  
+![3](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/c1d3fb6d-c35f-4813-befb-ceb34100f99b)
+
 4.	Run the login command provided by Firebase, and follow the prompts in your terminal
 5.	Now run the initialize command provided by Firebase to initialize your hosting
 a.	Make sure you are navigated to the directory you want to host your web files out of before running the initialize command. By default, it will run the initialize out of your current directory.
