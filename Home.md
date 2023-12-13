@@ -6,6 +6,10 @@ Final Delivery Links:
 
 [SDD](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/SDD-Final)
 
+Installation Guide
+
+User Manual
+
 Old Links:
 
 [Iteration 1](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/Iteration-1-Requirements)
