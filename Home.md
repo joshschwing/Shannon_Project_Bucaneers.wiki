@@ -18,4 +18,4 @@ Final Delivery Links:
 
 [Presentation ](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/Presentation)
 
-Demo Video
+[Demo Video](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/Demo)
