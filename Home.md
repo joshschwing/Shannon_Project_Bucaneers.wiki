@@ -1,4 +1,10 @@
-Welcome to the Shannon Health App wiki, by the Bucaneers!
+# Welcome to the Shannon Health App wiki, by the Bucaneers!
+
+## Developed by: Josh Schwing, Devoux Deysel, Tony Garcia, Adian Acosta
+
+## Our Course:
+
+## About Our Project:
 
 Final Delivery Links:
 
