@@ -1,0 +1,59 @@
+Database Setup
+Since our database is hosted through Firebase, we have the ability to import and export our database file as a JSON. Though we cannot speak on other database services, we will explain how to import our database setup from our GitHub into your own Firebase project.
+
+Requirements: A web browser and computer capable of running Firebase web client, a Google Firebase account, and a JSON file to import (available on our GitHub).
+
+Instructions:
+1.	Navigate to “Build” in the left sidebar Product categories.
+2.	Select “Realtime Database”.
+  
+![1](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/bc0b1da6-5550-43be-973e-8ad0cc04b7f2)
+
+3.	Select “Create Database”. Follow the prompts for the server location and security options you would like.
+ 
+![2](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/708326ef-1fdc-4b4e-99b4-3a0ee2e1030e)
+
+4.	Click the 3 dots in the top right of the database window, and select “Import JSON”.
+ 
+![3](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/cd7dbf56-7fed-4863-b330-ca466934b773)
+
+5.	Open up the file browser of your PC, and navigate to where you saved the copy of our JSON from our GitHub. 
+ 
+6.	Select import, confirm the overwrite of your existing (empty) database, and our database should be imported for you to use and edit as you like.
+ 
+Web App Setup
+Due to the simplicity of running HTML, CSS, and JavaScript code, there are a few different ways you can install/run the web app for our project. The easiest option includes just running the code locally on your computer, but there are also options like hosting it yourself on a GitHub account, or hosting on Firebase since that’s already where your database will be set up. Firebase will be the steps we outline for this guide.
+
+Requirements: A computer with admin access and a command line interface, a Firebase account, and a copy of the HTML, CSS, and JavaScript files you would like to host (available on our GitHub page)
+
+Instructions:
+1.	Navigate to “Hosting” in the left sidebar Product categories.
+ 
+2.	Click “get started”, and follow the instructions provided by firebase to get your hosting set up.
+ 
+3.	Run the terminal command provided by Google to install local side Firebase tools (Command Prompt on Windows, Terminal on Mac or Linux). Please note a picture of expected terminal input and output will be included after the final step.
+ 
+4.	Run the login command provided by Firebase, and follow the prompts in your terminal
+5.	Now run the initialize command provided by Firebase to initialize your hosting
+a.	Make sure you are navigated to the directory you want to host your web files out of before running the initialize command. By default, it will run the initialize out of your current directory.
+ 
+6.	Firebase will create a “public” directory in the directory you initialized in. You can now drag and drop the files you want to host into this “public” directory. Ideally, these would be the HTML, CSS, and JavaScript files you download from our GitHub.
+7.	Once the files you want hosted are moved, run the deploy command provided by Firebase. Your website is now hosted, and the terminal will print the URL so you or anyone can visit the site you’re hosting.
+ 
+ 
+iOS App Setup
+In a real life deployment of our application, it would be posted on the Apple app store and available for download, but since this is a proof of concept project, we are manually sideloading it.
+
+Requirements: A Mac running MacOS 13.5 or later, XCode 15 or later installed, and iPhone on iOS 17 or later with developer mode enable. An apple developer account may be required to sign the app for iOS installation.
+
+Instructions:
+1.	On our [Shannon GitHub page](https://github.com/joshschwing/Shannon_Project_Bucaneers), locate the file named “Shannon Health Sync.xcodeproj” and download it.
+2.	Double click this file and it should open in XCode. You are then able to compile it, and run it in the XCode iOS simulator, or follow the next steps to compile and run it on your own device.
+ 
+3.	Making sure your device is plugged into the Mac via USB, in the bar in the top middle of the screen, click the device name, which will default to a simulated iPhone, such as “iPhone 15 Pro”, next to the application’s title. This will generate a drop down that will show all available options. Click your device’s name.
+ 
+4.	Once your device is select the “Play” button in the top left corner. This will compile the app and begin installing it to your device.
+ 
+5.	Your device will complain that the app is not made by a trusted developer. You will need to navigate to iOS general settings, select “VPN and Device Management”. You should see a tab that says “Apple Development: [your email used to compile and sign the app]”. Click this, trust the app.
+   
+6.	Once the app is trusted, it is fully installed, and you can now run it.
