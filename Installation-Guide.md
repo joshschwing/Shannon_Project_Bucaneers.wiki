@@ -1,7 +1,7 @@
 # Database Setup
 Since our database is hosted through Firebase, we have the ability to import and export our database file as a JSON. Though we cannot speak on other database services, we will explain how to import our database setup from our GitHub into your own Firebase project.
 
-Requirements: A web browser and computer capable of running Firebase web client, a Google Firebase account, and a JSON file to import (available on our GitHub).
+### Requirements: A web browser and computer capable of running Firebase web client, a Google Firebase account, and a JSON file to import (available on our GitHub).
 
 Instructions:
 1.	Navigate to “Build” in the left sidebar Product categories.
