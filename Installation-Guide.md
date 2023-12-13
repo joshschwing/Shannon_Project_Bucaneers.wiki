@@ -29,7 +29,7 @@ Due to the simplicity of running HTML, CSS, and JavaScript code, there are a few
 A computer with admin access and a command line interface, a Firebase account, and a copy of the HTML, CSS, and JavaScript files you would like to host (available on our GitHub page)
 
 ### Instructions:
-1.	Navigate to “Hosting” in the left sidebar Product categories.
+1.	Navigate to “Hosting” in the left sidebar under Product categories in Firebase.
  
 2.	Click “get started”, and follow the instructions provided by firebase to get your hosting set up.
  
