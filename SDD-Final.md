@@ -79,7 +79,7 @@ Server Control
 
 Web UI
 
-![image](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/118304862/ca768497-03ec-4338-adb0-4f34fa032a72)
+![ShannonClassDiagram drawio (4)](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144281143/1075e6c0-31b3-42fc-b7e2-bce027d68a28)
 
 
 # 5. Implementation
