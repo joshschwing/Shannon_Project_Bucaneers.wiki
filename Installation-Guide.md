@@ -20,8 +20,12 @@ A web browser and computer capable of running Firebase web client, a Google Fire
 
 5.	Open up the file browser of your PC, and navigate to where you saved the copy of our JSON from our GitHub. 
  
+![4](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/10ac3588-1411-4e6a-88e2-ce937f2360ba)
+
 6.	Select import, confirm the overwrite of your existing (empty) database, and our database should be imported for you to use and edit as you like.
  
+![5](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/4fff6c74-c50b-4912-b9d0-ab5ee8ab0141)
+
 # Web App Setup
 Due to the simplicity of running HTML, CSS, and JavaScript code, there are a few different ways you can install/run the web app for our project. The easiest option includes just running the code locally on your computer, but there are also options like hosting it yourself on a GitHub account, or hosting on Firebase since that’s already where your database will be set up. Firebase will be the steps we outline for this guide.
 
