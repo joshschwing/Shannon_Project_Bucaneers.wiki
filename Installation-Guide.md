@@ -49,10 +49,16 @@ A computer with admin access and a command line interface, a Firebase account, a
 5.	Now run the initialize command provided by Firebase to initialize your hosting
 a.	Make sure you are navigated to the directory you want to host your web files out of before running the initialize command. By default, it will run the initialize out of your current directory.
  
+![4](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/6b8020bb-8dd8-4130-b303-8989d9085a08)
+
 6.	Firebase will create a “public” directory in the directory you initialized in. You can now drag and drop the files you want to host into this “public” directory. Ideally, these would be the HTML, CSS, and JavaScript files you download from our GitHub.
 7.	Once the files you want hosted are moved, run the deploy command provided by Firebase. Your website is now hosted, and the terminal will print the URL so you or anyone can visit the site you’re hosting.
  
+![5](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/89ea23ef-59f0-4511-8545-9e2728b615e1)
+
  
+![6](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e69e623a-905c-457d-a25e-eeb9aa1adac5)
+
 # iOS App Setup
 In a real life deployment of our application, it would be posted on the Apple app store and available for download, but since this is a proof of concept project, we are manually sideloading it.
 
