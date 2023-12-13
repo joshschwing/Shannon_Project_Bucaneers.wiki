@@ -67,12 +67,23 @@ A Mac running MacOS 13.5 or later, XCode 15 or later installed, and iPhone on iO
 
 ### Instructions:
 1.	On our [Shannon GitHub page](https://github.com/joshschwing/Shannon_Project_Bucaneers), locate the file named “Shannon Health Sync.xcodeproj” and download it.
+
 2.	Double click this file and it should open in XCode. You are then able to compile it, and run it in the XCode iOS simulator, or follow the next steps to compile and run it on your own device.
- 
+
+![1](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/97ad811f-34c9-4c7c-9d4b-6d75a005c617)
+
 3.	Making sure your device is plugged into the Mac via USB, in the bar in the top middle of the screen, click the device name, which will default to a simulated iPhone, such as “iPhone 15 Pro”, next to the application’s title. This will generate a drop down that will show all available options. Click your device’s name.
  
+![2](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/63562676-4491-4c89-97a9-a56db8d2f868)
+
 4.	Once your device is select the “Play” button in the top left corner. This will compile the app and begin installing it to your device.
  
+![3](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/afd3e9d3-6557-4f2d-8096-f0081a86928c)
+
 5.	Your device will complain that the app is not made by a trusted developer. You will need to navigate to iOS general settings, select “VPN and Device Management”. You should see a tab that says “Apple Development: [your email used to compile and sign the app]”. Click this, trust the app.
    
+![4](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/8bdc9753-3075-4d0a-b8f4-9cbeb67b7ecd)
+![5](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/e3fc1180-85fc-4481-a350-44c25c73831e)
+![6](https://github.com/joshschwing/Shannon_Project_Bucaneers/assets/144168861/71d97349-7125-4320-878b-25f2d71c5b67)
+
 6.	Once the app is trusted, it is fully installed, and you can now run it.
