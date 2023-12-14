@@ -84,7 +84,13 @@ Web UI
 
 # 5. Implementation
 
-this needs a full rewrite. i will do this with Devoux when we call tomorrow (12/12)
+Our code section is organized by what each file is for. Swift and Xcode related files are in the iOS app directory, because those are all the files associated with our iOS patient app. All HTML, CSS, and JavaScript are in our Web App directory, because that is the only other type of coding languages we used. These files are all to do with our web app, which is where most of the project is written. There is also a folder for database, which is just a JSON file of our database export.
+
+Most web app files (HTML, CSS, JavaScript) files are written by Devoux, though he did take a few files from Tony and Adian to integrate into his.
+
+Most of the SwiftUI files are written by Josh, but he did get some help with them from Adian in fixing bugs and other issues.
+
+The database has gone through a few iterations of redesign, and each group member has played a role in designing and maintaining the database at some point.
 
 # Glossary
 * **Apple HealthKit:** An API developed by Apple that lets developers create health and fitness apps that can share data with the official IOS Health application
