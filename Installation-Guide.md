@@ -61,13 +61,19 @@ a.	Make sure you are navigated to the directory you want to host your web files 
 
 
 For Management and Setup of the Azia template:
+
 How to use Shannon Webpage Dashboard?
 
 0 - Install node-gyp package. If you don’t know installation steps, please [click here](https://github.com/nodejs/node-gyp)
+
 1 - Click the Clone or Download button in GitHub and download as a ZIP file or you can enter the command git clone https://github.com/BootstrapDash/azia-admin.git in you terminal to get a copy of this Dashboard, sign-in, and sign-up webpages that includes bootstrap and other library files.
+
 2 - After the files have been downloaded you will get a folder with all the required files.
+
 3 - Open your terminal (Run as Administrator). You can install all the dependencies in the template by running the command npm install. All the required files are in the node modules. If you did not run with admin authorities, you can see errors.
+
 4 - Find the file named index.html, check what components you need. Open the file in a text editor and you can start editing so the webpage fits the needs of the user. Comments have been added to the code to show the user possible functionalities that can be added.
+
 5 - Now that your project has kick-started, all you need to do now is to code and make changes in order to connect the required database to the webpage.
 
 # iOS App Setup
