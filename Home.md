@@ -19,3 +19,5 @@ Final Delivery Links:
 [Presentation ](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/Presentation)
 
 [Demo Video](https://github.com/joshschwing/Shannon_Project_Bucaneers/wiki/Demo)
+
+[Final Project Timeline](https://github.com/users/joshschwing/projects/5/views/3)
