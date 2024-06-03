@@ -2,6 +2,6 @@
 
 [Shannon Patient Monitoring and Analysis Project.pdf](https://github.com/user-attachments/files/15538797/Shannon.Patient.Monitoring.and.Analysis.Project.pdf)
 
-<a href=" 
-[Shannon.Patient.Monitoring.and.Analysis.Project (1).pdf](https://github.com/user-attachments/files/15538861/Shannon.Patient.Monitoring.and.Analysis.Project.1.pdf)
-" class="image fit"><img src="images/marr_pic.jpg" alt=""></a>
+<a href="pdfs/ProjMarr_slides.pdf" class="image fit"><img src="images/marr_pic.jpg" alt=""></a>
+
+[Testing]https://github.com/user-attachments/files/15538863/Shannon.Patient.Monitoring.and.Analysis.Project.1.pdf
